@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 450" width="200" height="225">
+  <defs>
+    <linearGradient id="sunGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f7931e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fbb03b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sun background -->
+  <circle cx="200" cy="140" r="110" fill="url(#sunGradient)"/>
+  
+  <!-- Acacia Tree Silhouette -->
+  <path d="M180 240 
+           Q175 200 160 180
+           Q150 160 120 155
+           Q100 150 90 140
+           Q85 135 95 132
+           Q110 128 130 130
+           Q140 125 135 118
+           Q130 110 145 108
+           Q160 105 175 115
+           Q185 110 190 105
+           Q200 100 215 110
+           Q230 108 240 115
+           Q255 118 250 128
+           Q270 132 285 138
+           Q295 145 280 152
+           Q260 160 240 162
+           Q230 180 225 200
+           Q220 220 220 240
+           Z" 
+        fill="#4a1c1c"/>
+  
+  <!-- Tree trunk extension -->
+  <path d="M205 240 
+           L205 280
+           Q200 290 180 295
+           Q170 300 175 305
+           Q200 300 220 305
+           Q240 300 230 295
+           Q210 290 215 280
+           L215 240
+           Z" 
+        fill="#4a1c1c"/>
+  
+  <!-- Rhino Silhouette -->
+  <path d="M80 280
+           Q75 260 85 250
+           Q90 240 105 238
+           Q115 235 125 240
+           Q135 238 145 242
+           Q155 240 165 245
+           Q175 250 180 260
+           Q185 270 180 285
+           Q178 295 170 300
+           Q165 305 150 305
+           L140 305
+           L135 315
+           Q130 320 125 315
+           L120 305
+           Q110 305 100 300
+           Q90 295 85 285
+           Q78 275 80 280
+           Z
+           M145 248
+           Q150 245 155 248
+           Q158 252 153 255
+           Q148 253 145 248
+           Z" 
+        fill="#4a1c1c"/>
+  
+  <!-- Rhino Horn -->
+  <path d="M85 255
+           Q80 245 78 240
+           Q75 235 82 242
+           Q88 248 90 255
+           Z" 
+        fill="#4a1c1c"/>
+  
+  <!-- SHIKOME Text -->
+  <text x="200" y="370" 
+        font-family="Arial Black, Impact, sans-serif" 
+        font-size="70" 
+        font-weight="900" 
+        text-anchor="middle" 
+        fill="#4a1c1c"
+        letter-spacing="2">SHIKOME</text>
+  
+  <!-- safari & tours Text -->
+  <text x="200" y="415" 
+        font-family="Brush Script MT, cursive, sans-serif" 
+        font-size="38" 
+        text-anchor="middle" 
+        fill="#4a1c1c"
+        font-style="italic">safari &amp; tours</text>
+</svg>
